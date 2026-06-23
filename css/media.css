@@ -1,0 +1,155 @@
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+    #hero{
+        background-attachment: fixed;
+    }
+
+    .hero_title{
+        font-size: 48px !important;
+        line-height: 1.25 !important;
+        margin-bottom: 24px !important;
+    }
+
+    .hero_des{
+       font-size: 16px !important;
+        line-height: 1.625 !important;
+        margin-bottom: 32px !important; 
+    }
+
+    .hero_img img {
+        height: 384px;
+    }
+
+    .hero_img_budage{
+    border: 1px solid #364153;
+    left: -14px;
+    bottom: -14px;
+    box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1),
+                0 8px 10px -6px rgba(0,0,0,0.1);
+}
+/*SECTION TWO */
+#latest_games, .what_we_do{
+    padding-block: 96px;
+}
+
+/* Section three */
+.what_we_do_span{
+    font-size: 15px ;
+    line-height: 1.2;   
+}
+
+.what_we_do_title{
+    font-size: 33.75px ;
+    line-height: 1.11111;  
+}
+
+.icon_card{
+    width: 60px;
+    height: 60px;
+    margin-bottom: 15px;
+}
+.icon_card i{
+font-size: 22.5px;
+line-height: 1.33333;
+}
+.what_we_do_card h3{
+font-size: 18.75px;
+}
+/* Section Four */
+#sponsors{
+    padding-block: 75px;
+}
+.sponsors_cards{
+    padding-inline: 22.5px;
+}
+
+.card_img{
+    width: 90px;
+    height: 90px;
+    margin-inline-end:15px;
+    border-radius: 11.25px;
+}
+
+.left-fade-overlay {
+    width: 120px;
+}
+
+.right-fade-overlay {
+    width: 120px;
+}
+
+.sponsors_background{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    z-index: -10;
+    transform: translate(-50%, -50%);
+
+    width: 1200px;
+    height: 350px;
+
+    background: radial-gradient(
+        circle,
+        rgba(203, 254, 28, 0.85) 0%,
+        transparent 60%
+    );
+
+    pointer-events: none;
+}
+
+}
+@media (min-width: 992px) {
+
+    .hero_title{
+        font-size: 60px !important;
+    }
+
+    .hero_des{
+       margin-inline: 0 !important;
+    }
+
+    /* .hero_img img {
+        height: 384px
+    } */
+  .hide-on-desktop {
+    display: none;
+    margin-block: 0;
+
+  }
+
+  /* Section Four */
+#sponsors{
+    padding-block: 80px;
+}
+.sponsors_cards{
+    padding-inline: 24px;
+}
+
+.card_img{
+    width: 96px;
+    height: 96px;
+    margin-inline-end:16px;
+    border-radius: 12px;
+}
+
+.collapse{
+    border: none;
+}
+
+.btn-shine{
+    padding: 8px 24px !important;
+}
+.navbar-nav .nav-link {
+    line-height: 40px !important;
+}
+.navbar-nav .nav-link,
+.nav_span,
+.btn-shine {
+    display: flex !important;
+    align-items: center !important;
+}
+
+ 
+}
